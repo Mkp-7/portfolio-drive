@@ -543,7 +543,7 @@ html,body{width:100%;height:100vh;overflow:hidden;background:#04080f;font-family
         <div class="lcard-head">Education</div>
         <div class="lfield"><div class="lfield-lbl lfield-title">Master of Science &middot; Data Science</div><div class="lfield-val"><strong>Montclair State University</strong></div><div class="lfield-val">New Jersey, USA &nbsp;&middot;&nbsp; GPA 4.0 / 4.0</div><div class="lfield-val">Sep 2024 &ndash; May 2026</div></div>
         <div class="lfield"><div class="lfield-lbl lfield-title">Bachelor of Engineering &middot; Information Technology</div><div class="lfield-val"><strong>CVM University, India</strong></div><div class="lfield-val">GPA 3.58 / 4.0 &nbsp;&middot;&nbsp; Jun 2020 &ndash; Mar 2024</div></div>
-        <div class="lfield"><div class="lfield-lbl">Location</div><div class="lfield-val">Clifton, New Jersey, USA (Open to relocation)</div></div>
+        <div class="lfield"><div class="lfield-lbl">Location</div><div class="lfield-val">USA (Open to relocation)</div></div>
       </div>
       <div class="lcard">
         <div class="lcard-head">Technical Skills</div>
